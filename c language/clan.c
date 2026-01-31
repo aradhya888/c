@@ -92,12 +92,6 @@
 // }
 
 
+git config --global user.email "aradhyachauhan886@gmailcom"
 
-#include <stdio.h>
-int main() {
-    bool a=true;
-    bool b=false;
-    printf("True: %d\n", a);
-    printf("False: %d\n", b);
-return 0;
-}
+git config --global user.name "Aradhya Singh Chauhan"
